@@ -1,19 +1,35 @@
-# CALCULADORA DE GASTOS
+# Calculadora de Gastos del Hogar
 
-Esta calculadora de gastos, es mi primer proyecto para Github, donde demuestro el uso básico de python,
-en las que utilizo uso de variables, condiciones, diseño y un código limpio.
-La aplicación permite resgistrar ingresos de diferentes indoles y guardarlos, de igual manera con los gastos,
-donde se genera un resumen con color de todo lo que se registro, dependiendo el si quedan profits o losses
+Aplicación de escritorio para registrar ingresos y gastos personales con interfaz gráfica moderna.
 
-## Tecnologías 
+Este es mi primer proyecto en Python y GitHub. En él aplico variables, condicionales, funciones, ciclos, diccionarios y diseño de interfaces con CustomTkinter.
+
+## Tecnologías
+- Python 3.12
+- CustomTkinter (interfaz gráfica)
+- Tkinter Messagebox (mensajes de validación)
+- Datetime (manejo de fechas)
 
 ## Cómo instalar
+1. Tener [Python 3.12](https://www.python.org/downloads/) instalado
+2. Clonar este repositorio
+3. Instalar dependencias: `pip install customtkinter`
+4. Ejecutar la aplicación:
 
 ## Cómo usar
-Al abrir la aplicación el usuario encontrara tres botones, uno para de gastos en este la aplicación tendra la fecha, 
+La aplicación tiene tres opciones principales:
 
-## Autor 
-Alejandro Barbosa
+- **Registrar Ingreso**: permite ingresar fecha, monto, categoría (Salario, Freelance, Negocio, Ventas, Otros) y una descripción opcional.
+- **Registrar Gasto**: mismo formato con categorías de gasto (Alimentación, Transporte, Vivienda, Entretenimiento, Suscripciones, Otros).
+- **Ver Resumen**: muestra todos los registros organizados, el total de ingresos, el total de gastos y el balance final. El balance se muestra en azul si es positivo o en rojo si hay pérdida.
+
+### Validaciones
+- No se permiten montos vacíos, negativos ni con letras
+- La fecha se genera automáticamente
+
+## Autor
+**Alejandro Barbosa**
+Estudiante de Ingeniería de Sistemas — Universidad Central, Bogotá
 
 
 
